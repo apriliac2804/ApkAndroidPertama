@@ -34,7 +34,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="20sp"
-        android:text="username"
+        android:text="Username"
         android:textStyle="bold" />
 
     <EditText
@@ -74,14 +74,14 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="20sp"
-        android:backgroundTint="#525D66"
+        android:backgroundTint="#2196F3"
         android:text="SUBMIT" />
 
     <Button
         android:id="@+id/buttonDaftar"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:backgroundTint="#2196F3"
+        android:backgroundTint="#F44336"
         android:text="DAFTAR" />
 
 </LinearLayout>
